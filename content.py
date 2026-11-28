@@ -132,4 +132,19 @@ GUIDES = [
                 ("Review the buying figure", "Use the panel tool for a simple layout and the edging tool for perimeter. Extra length is a user decision that needs a written reason. Check roll size, availability and the shop's cutting rules before purchase; a calculator cannot promise stock or pattern fit."),
             ], "example": "Plan: 6 finished 40 × 50 cm panels; cut 42 × 52 cm; usable width 144 cm; 3 panels/row; 2 rows; 104 cm base; 10 cm test margin; 114 cm planned.", "pitfall": "Do not discard the source dimensions and orientation after saving only the final 1.14 m result."},
     },
+    {
+        "slug": "dua-ukuran-panel-satu-kain", "sources": ["usu", "nist"],
+        "id": {"title": "Rencanakan dua ukuran panel pada satu kain", "summary": "Pisahkan kebutuhan tiap ukuran, lalu uji susunannya bersama sebelum membeli kain.",
+            "sections": [
+                ("Hitung tiap kelompok", "Catat ukuran potong, jumlah, dan arah serat untuk setiap jenis panel. Kalkulator panel menerima satu ukuran berulang setiap kali, jadi hitung kelompok A dan B secara terpisah dengan lebar efektif kain yang sama. Jumlah kedua panjang itu adalah rencana sederhana bila kelompok dipotong berturut-turut."),
+                ("Uji ruang sisa baris", "Gambar baris potong sesuai skala. Panel lebih kecil mungkin muat di samping panel besar, tetapi periksa orientasi serat, arah motif, dan jarak potong. Jika susunan gabungan valid, ukur panjang barisnya dari sketsa, bukan mengurangi total berdasarkan perkiraan luas kain."),
+                ("Simpan dua hasil", "Tuliskan panjang rencana terpisah dan panjang susunan gabungan, bila telah diuji. Tambahkan cadangan hanya dengan alasan yang jelas, misalnya pencocokan motif terukur. Ukur lagi lebar efektif setelah persiapan kain; perubahan lebar dapat mengubah jumlah panel per baris."),
+            ], "example": "Kain efektif 140 cm: empat panel A berukuran potong 60 × 50 cm membutuhkan 2 baris × 50 cm = 100 cm. Dua panel B 40 × 30 cm membutuhkan 1 baris × 30 cm = 30 cm. Rencana terpisah = 130 cm, sebelum tambahan yang dipilih pengguna.", "pitfall": "Jangan menyebut 130 cm sebagai kebutuhan minimum; susunan gabungan, arah serat, dan motif bisa mengubah panjang yang diperlukan."},
+        "en": {"title": "Plan two panel sizes on one fabric", "summary": "Calculate each size separately, then test a combined layout before buying fabric.",
+            "sections": [
+                ("Calculate each group", "Record cut dimensions, count and grain direction for each panel type. The panel calculator accepts one repeated size at a time, so run groups A and B separately with the same usable fabric width. Adding their lengths gives a simple plan when the groups are cut one after another."),
+                ("Test remaining row space", "Sketch cutting rows to scale. A smaller panel may fit beside a larger one, but check grain, print direction and cutting clearance. If the combined layout works, measure its row lengths from the sketch rather than subtracting a guessed area saving."),
+                ("Keep both results", "Record the separate-group plan and the combined-layout length if tested. Add a margin only for a stated reason, such as a measured print match. Remeasure usable width after fabric preparation; a width change can alter pieces per row."),
+            ], "example": "With 140 cm usable width, four A panels cut at 60 × 50 cm need 2 rows × 50 cm = 100 cm. Two B panels cut at 40 × 30 cm need 1 row × 30 cm = 30 cm. The separate-group plan is 130 cm before any user-chosen margin.", "pitfall": "Do not call 130 cm a guaranteed minimum; combined placement, grain and print can change the required length."},
+    },
 ]

@@ -4,11 +4,11 @@ An original, bilingual sewing-measurement and fabric-planning site for `jahit.vi
 
 ## Contents
 
-- Eight original guides in Indonesian and English, each with a worked example, a pitfall and relevant source links.
+- Nine original guides in Indonesian and English, each with a worked example, a pitfall and relevant source links.
 - Two browser-only calculators: a repeated rectangular-panel fabric planner and a rectangular edging-tape estimator.
 - Users supply usable width, cut dimensions and their own extra length. The tools do not rotate patterns, match prints, assume a universal waste rate or claim fabric stock.
 - Static HTML with per-page canonicals, ID/EN `hreflang`, Article or WebPage JSON-LD, sitemap, robots.txt and ads.txt.
-- GA4 `G-79X7K7H4MJ` and AdSense `ca-pub-6180580801533680` on content pages. Consent defaults denied and Funding Choices is present. Ad serving depends on account approval and applicable consent.
+- GA4 `G-79X7K7H4MJ` and the shared Vijeron advertising loader on content pages. Google consent defaults denied; ad serving depends on provider availability and applicable privacy choices.
 
 ## Build and check
 
