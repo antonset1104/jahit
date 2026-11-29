@@ -9,6 +9,7 @@ SOURCES = {
     "measure": ("Sewing & Craft Alliance — Measuring Tools", "https://www.sewing.org/files/guidelines/1_135_measuring%20tools.pdf"),
     "shrink": ("CottonWorks — Shrinkage & Skewing", "https://cottonworks.com/learning-hub/quality-assurance/shrinking-and-skewing/"),
     "nist": ("NIST — Metric (SI) Units", "https://www.nist.gov/pml/owm/metric-si/si-units"),
+    "pillow": ("Sewing & Craft Alliance — Pillows", "https://www.sewing.org/files/guidelines/8_120_pillows.pdf"),
 }
 
 GUIDES = [
@@ -148,3 +149,29 @@ GUIDES = [
             ], "example": "With 140 cm usable width, four A panels cut at 60 × 50 cm need 2 rows × 50 cm = 100 cm. Two B panels cut at 40 × 30 cm need 1 row × 30 cm = 30 cm. The separate-group plan is 130 cm before any user-chosen margin.", "pitfall": "Do not call 130 cm a guaranteed minimum; combined placement, grain and print can change the required length."},
     },
 ]
+
+GUIDES.append({
+    "slug": "dua-panel-sarung-bantal", "sources": ["pillow", "measure", "seam"],
+    "id": {
+        "title": "Rencanakan dua panel untuk sarung bantal sederhana",
+        "summary": "Bedakan ukuran jadi, ukuran potong, dan tata letak dua panel sebelum memotong kain.",
+        "sections": [
+            ("Mulai dari ukuran jadi dan jenis penutup", "Tentukan lebar dan tinggi sarung yang ingin selesai, lalu pilih cara menutupnya. Panduan ini memakai dua panel persegi panjang dengan satu bukaan yang dijahit setelah bantal dimasukkan. Ritsleting, lipatan amplop, pipa tepi, atau bentuk bantal khusus membutuhkan pola dan tambahan kain berbeda. Ukur bantal atau isinya secara nyata; label ukuran saja tidak menjamin hasil pas."),
+            ("Tambahkan kampuh pada tiap tepi jahit", "Untuk dua panel sederhana yang dijahit pada empat tepi dengan kampuh sama, lebar potong tiap panel = lebar jadi + 2 × kampuh, dan tinggi potong = tinggi jadi + 2 × kampuh. Potong satu panel depan dan satu panel belakang. Tandai bukaan pada satu sisi sebelum menjahit keliling. Panduan Sewing & Craft Alliance menggunakan dua potongan dan mengingatkan agar lebar kain cukup untuk keduanya."),
+            ("Uji susunan pada lebar efektif kain", "Bandingkan jumlah lebar potong kedua panel dengan lebar kain yang dapat dipakai setelah tepi selvage, susut, dan arah motif diperhitungkan. Jika dua panel muat berdampingan, panjang baris ditentukan tinggi potong; jika tidak, susun dalam dua baris dan jumlahkan panjangnya. Sketsa pola pada kain sebelum membeli. Kalkulator panel di situs ini membantu perkiraan persegi panjang, tetapi tidak menguji arah motif atau jahitan penutup."),
+        ],
+        "example": "Contoh ilustratif: sarung jadi 40 × 40 cm dengan kampuh pilihan 1 cm pada setiap tepi membutuhkan dua panel 42 × 42 cm. Pada kain efektif 90 cm, keduanya dapat diletakkan berdampingan karena 42 + 42 = 84 cm, sehingga panjang dasar satu baris 42 cm sebelum susut, motif, dan tambahan pilihan.",
+        "pitfall": "Jangan menghitung satu panel saja atau menganggap bukaan ritsleting dan lipatan amplop memakai ukuran potong yang sama dengan penutup jahit sederhana.",
+    },
+    "en": {
+        "title": "Plan two fabric panels for a simple cushion cover",
+        "summary": "Separate finished size, cut size and the two-panel layout before cutting fabric.",
+        "sections": [
+            ("Start with finished size and closure", "Choose the intended finished width and height, then decide how the cover closes. This guide assumes two rectangular panels with an opening sewn shut after inserting the cushion. A zipper, envelope overlap, piping or shaped cushion needs a different pattern and extra fabric. Measure the actual insert; a size label alone does not guarantee fit."),
+            ("Add seam allowance on every sewn edge", "For two simple panels sewn on all four sides with the same allowance, cut width equals finished width plus twice the allowance, and cut height equals finished height plus twice the allowance. Cut one front and one back. Mark an opening on one side before sewing around the edges. The Sewing & Craft Alliance pillow guide uses two pieces and reminds readers to check fabric width for both."),
+            ("Test the layout against usable fabric width", "Compare the combined cut widths with the width you can use after accounting for selvages, shrinkage and print direction. If two panels fit side by side, one row needs the cut height; otherwise, plan two rows and add their lengths. Sketch the pieces before buying. This site's panel calculator estimates rectangles but does not validate print matching or closure construction."),
+        ],
+        "example": "Illustration: a 40 × 40 cm finished cover with a chosen 1 cm seam allowance on every edge needs two 42 × 42 cm panels. On 90 cm of usable fabric, both fit across because 42 + 42 = 84 cm. The base row length is 42 cm before shrinkage, print matching and a chosen extra allowance.",
+        "pitfall": "Do not plan only one panel or assume a zipper or envelope closure uses the same cut size as a simple sewn opening.",
+    },
+})

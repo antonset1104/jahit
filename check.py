@@ -37,9 +37,9 @@ def local_target(url: str) -> Path | None:
 
 
 def check() -> None:
-    assert len(GUIDES) == 9
+    expected_public = 2 * len(GUIDES) + 12
     pages = sorted(OUT.rglob("*.html"))
-    assert len(pages) == 31, f"expected 30 public pages plus 404, got {len(pages)}"
+    assert len(pages) == expected_public + 1, f"expected {expected_public} public pages plus 404, got {len(pages)}"
     for file in pages:
         if file.name == "404.html":
             continue
@@ -73,10 +73,10 @@ def check() -> None:
     tree = ElementTree.parse(OUT / "sitemap.xml")
     ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     urls = [n.text for n in tree.findall("s:url/s:loc", ns)]
-    assert len(urls) == 30 and len(set(urls)) == 30
+    assert len(urls) == expected_public and len(set(urls)) == expected_public
     assert all(url.startswith(SITE + "/") for url in urls)
     assert (OUT / "robots.txt").read_text(encoding="utf-8").find("sitemap.xml") >= 0
-    print("PASS: 30 public pages, 9 bilingual sewing guides, local links, sitemap, metadata, tags")
+    print(f"PASS: {expected_public} public pages, {len(GUIDES)} bilingual sewing guides, local links, sitemap, metadata, tags")
 
 
 if __name__ == "__main__":
